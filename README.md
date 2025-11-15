@@ -31,13 +31,6 @@ Built using **JavaScript (ES6+), HTML5, and CSS3**.
 
 ---
 
-## Screenshot
-
-![Screenshot](screenshot.png)  
-
-*(Optional: Add a screenshot of your app here)*
-
----
 
 ## Live Demo
 
